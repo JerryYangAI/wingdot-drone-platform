@@ -5,11 +5,11 @@ import { Mail, Phone, MessageCircle } from "lucide-react";
 
 export default function Footer() {
   const serviceLinks = [
-    { href: "/business-events", label: "Corporate Events" },
-    { href: "/personal-shows", label: "Personal Shows" },
-    { href: "/personal-shows", label: "Wedding Packages" },
-    { href: "/business-events", label: "Brand Activations" },
-    { href: "/business-events", label: "Festival Performances" },
+    { href: "/business-events", label: "Corporate Events", id: "corporate-events" },
+    { href: "/personal-shows", label: "Personal Shows", id: "personal-shows" },
+    { href: "/personal-shows", label: "Wedding Packages", id: "wedding-packages" },
+    { href: "/business-events", label: "Brand Activations", id: "brand-activations" },
+    { href: "/business-events", label: "Festival Performances", id: "festival-performances" },
   ];
 
   const supportLinks = [
@@ -68,7 +68,7 @@ export default function Footer() {
             <h3 className="text-lg font-semibold mb-4 text-white">Services</h3>
             <ul className="space-y-2 text-gray-400">
               {serviceLinks.map((link) => (
-                <li key={link.href}>
+                <li key={link.id}>
                   <Link 
                     href={link.href} 
                     className="hover:text-electric transition-colors"
