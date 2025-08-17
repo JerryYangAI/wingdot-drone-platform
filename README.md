@@ -1,8 +1,8 @@
-# WindDot - Global Drone Light Show Platform
+# WingDot - Global Drone Light Show Platform
 
-![WindDot](https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&h=400)
+![WingDot](https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&h=400)
 
-WindDot is a comprehensive full-stack web application for booking drone light show services worldwide. The platform serves both corporate clients and individual customers with spectacular drone performances across 100+ cities globally.
+WingDot is a comprehensive full-stack web application for booking drone light show services worldwide. The platform serves both corporate clients and individual customers with spectacular drone performances across 100+ cities globally.
 
 ## ✨ Key Features
 
@@ -54,8 +54,8 @@ WindDot is a comprehensive full-stack web application for booking drone light sh
 ### Installation
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/winddot.git
-cd winddot
+git clone https://github.com/your-username/wingdot.git
+cd wingdot
 
 # Install dependencies
 npm install
@@ -152,12 +152,12 @@ NODE_ENV=development
 
 ## 🤝 Contributing
 
-This is a production application for WindDot's global drone light show services. For business inquiries or partnership opportunities, please contact through the website's booking system.
+This is a production application for WingDot's global drone light show services. For business inquiries or partnership opportunities, please contact through the website's booking system.
 
 ## 📄 License
 
-Copyright © 2024 WindDot. All rights reserved.
+Copyright © 2024 WingDot. All rights reserved.
 
 ---
 
-**WindDot** - *Lighting up celebrations worldwide, one drone at a time.* ✨🚁
+**WingDot** - *Lighting up celebrations worldwide, one drone at a time.* ✨🚁

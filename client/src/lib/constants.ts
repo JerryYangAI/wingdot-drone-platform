@@ -1,5 +1,5 @@
 export const COMPANY_INFO = {
-  name: "WindDot",
+  name: "WingDot",
   domain: "WingDot.com",
   tagline: "Drone Light Shows On-Demand",
   description: "Book spectacular drone performances in 100+ cities worldwide. From intimate weddings to massive corporate events.",

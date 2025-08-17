@@ -1,8 +1,8 @@
-# WindDot Drone Light Show Platform
+# WingDot Drone Light Show Platform
 
 ## Overview
 
-WindDot is a full-stack web application for booking drone light show services worldwide. The platform offers both corporate event solutions and personal celebration packages, with a comprehensive content management system showcasing case studies, achievements, and testimonials. Built as a modern React application with a Node.js/Express backend, the system is designed for global scalability with support for 100+ cities.
+WingDot is a full-stack web application for booking drone light show services worldwide. The platform offers both corporate event solutions and personal celebration packages, with a comprehensive content management system showcasing case studies, achievements, and testimonials. Built as a modern React application with a Node.js/Express backend, the system is designed for global scalability with support for 100+ cities.
 
 ## User Preferences
 
